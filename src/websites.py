@@ -416,8 +416,8 @@ class InstagramLink(GenericWebsiteLink):
     routes = generate_routes(
         "instagram.com",
         {
-            "/:media_type(p|reels?)/:id": ['img_index'],
-            "/:username/:media_type(p|reels?)/:id": ['img_index'],
+            "/share/:media_type(p|reels?)?/:hash": ['img_index'],
+            "/:username?/:media_type(p|reels?)/:id": ['img_index'],
             "/stories/:username/:id": None,
             "/:username": None,
     })
