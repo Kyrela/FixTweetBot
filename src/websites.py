@@ -353,7 +353,11 @@ class EmbedEZLink(GenericWebsiteLink):
         subdomain = self.route_fix_subdomain() + subdomain
         prepared_url = self.get_patched_url(self.match['domain'], subdomain, self.route_fix_post_path_segments())
         try:
-            async with utils.session.get("https://embedez.com/api/v1/providers/combined", params={'q': prepared_url}) as response:
+            async with utils.session.get(
+                    "https://embedez.com/api/v1/providers/combined",
+                    headers={'Authorization': f'Bearer {discore.config.embedez_token}'} if discore.config.embedez_token else {},
+                    params={'q': prepared_url}
+            ) as response:
                 if response.status != 200:
                     _logger.warning("EmbedEZ request error for link: %s (status code: %d, body: %s)", prepared_url, response.status, await response.text())
                     await Event.buff_cr({'name': 'embedez_fixer_error', 'data': {'link': prepared_url, 'status_code': response.status, 'response_body': await response.text()}})
