@@ -1,5 +1,5 @@
-description: "This bot automatically repost x.com and twitter.com posts as fxtwitter ones."
-version: "3.4.0"
+description: "This bot fixes social media embeds, using online services (such as FxTwitter)"
+version: "3.4.1"
 color: 0x1d9bf0
 hot_reload: false
 about_command: true
