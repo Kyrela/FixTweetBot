@@ -4,6 +4,7 @@ color: 0x1d9bf0
 hot_reload: false
 about_command: true
 analytic: true
+embed_timeout: 11
 
 log:
   file: "log.txt"
