@@ -701,7 +701,7 @@ class BiliBiliLink(GenericWebsiteLink):
     routes = generate_routes(
         ["bilibili.com", "b23.tv"],
         {
-            "/video/:id": ['p'],
+            "/:username?/video/:hash": ['p'],
             "/:id": None,
             "/bangumi/play/:id": None,
             "/bangumi/media/:id": None,
