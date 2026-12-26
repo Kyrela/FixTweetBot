@@ -2,21 +2,21 @@ placeholder: 0
 about:
   command:
     name: "关于"
-    description: "取得关于机器人的资讯"
+    description: "获取关于机器人的信息"
   name: "关于"
-  description: "这个机器人会自动将社群媒体连结重新发佈为「修復的」版本。"
+  description: "这个机器人会自动将社交媒体链接重新发布为“修复后”版本。"
   help:
     name: "帮助"
     value: "使用 `%{settings_command}` 在您的群组中设定机器人。\n 如果您在使用机器人时遇到问题，请使用 `%{settings_command}` 命令的 `%{troubleshooting_section}` 部分。\n 加入 [支援群组](%{support_link}) 以取得更多协助。"
   premium:
     name: "会员"
-    "true": "✨ 这个伺服器已启用会员功能！✨"
-    "false": "这个伺服器没有会员。"
+    "true": "✨ 这个服务器已启用会员功能！✨"
+    "false": "这个服务器没有会员。"
   invite: "邀请"
-  source: "原始码"
-  support: "支援伺服器"
+  source: "源代码"
+  support: "支持服务器"
   links:
-    name: "连结"
+    name: "链接"
     value: |
       - [邀请连结](%{invite_link})
       - [Tog.gg 页面](%{topgg_link})（请投票！）
@@ -26,49 +26,52 @@ about:
       - [支援伺服器](%{support_link})
 settings:
   command:
-    name: "设定"
-    description: "管理 FixTweet 的设定"
-  title: "设定"
-  description: "选择一个设定以查看其详细资讯"
-  placeholder: "选择一个设定"
+    name: "设置"
+    description: "管理 FixTweet 的设置"
+  title: "设置"
+  description: "选择一个设置以查看其详细信息"
+  placeholder: "选择一个设置"
   perms:
     scope: " 在 %{scope}"
     label: "\n\n在 %{channel} 的权限：\n"
     missing_label: "\n\n**缺少的权限：**\n"
     view_channel:
-      "true": "🟢 `检视频道` 权限"
-      "false": "🔴 缺少 `检视频道` 权限"
+      "true": "🟢 `查看频道` 权限"
+      "false": "🔴 缺少 `查看频道` 权限"
     send_messages:
-      "true": "🟢 `发送讯息` 权限"
-      "false": "🔴 缺少 `发送讯息` 权限"
+      "true": "🟢 `发送消息` 权限"
+      "false": "🔴 缺少 `发送消息` 权限"
     send_messages_in_threads:
-      "true": "🟢 `在讨论串中传送讯息` 权限"
-      "false": "🔴 缺少 `在讨论串中传送讯息` 权限"
+      "true": "🟢 `在子区中发送消息` 权限"
+      "false": "🔴 缺少 `在子区中发送消息` 权限"
     embed_links:
-      "true": "🟢 `嵌入连结` 权限"
-      "false": "🔴 缺少 `嵌入连结` 权限"
+      "true": "🟢 `嵌入链接` 权限"
+      "false": "🔴 缺少 `嵌入链接` 权限"
     manage_messages:
-      "true": "🟢 `管理讯息` 权限"
-      "false": "🔴 缺少 `管理讯息` 权限"
+      "true": "🟢 `管理消息` 权限"
+      "false": "🔴 缺少 `管理消息` 权限"
     read_message_history:
-      "true": "🟢 `读取讯息历史` 权限"
-      "false": "🔴 缺少 `读取讯息历史` 权限"
+      "true": "🟢 `读取消息历史` 权限"
+      "false": "🔴 缺少 `读取消息历史` 权限"
+    manage_webhooks:
+      "true": "🟢 `管理 Webhook` 权限"
+      "false": "🔴 缺少 `管理 Webhook` 权限"
   filters:
     button:
       toggle:
         "true": "启用"
         "false": "停用"
       toggle_default:
-        "true": "预设启用"
-        "false": "预设停用"
-        "premium": "更改预设行为（会员）"
+        "true": "默认启用"
+        "false": "默认禁用"
+        "premium": "更改默认行为（会员）"
       reset:
-        "false": "重设所有"
+        "false": "重置所有"
         "true": "你确定吗？所有变更将会遗失"
     labels:
       default:
-        "true": "🟢 预设启用（*黑名单*）"
-        "false": "🔴 预设停用（*白名单*）"
+        "true": "🟢 默认启用（*黑名单*）"
+        "false": "🔴 默认禁用（*白名单*）"
       details:
         on_list:
           "true": " （*在 %{list} 上*）"
@@ -92,6 +95,7 @@ settings:
     state:
       "true": "🟢 为 %{element} 启用%{details}"
       "false": "🔴 为 %{element} 停用%{details}"
+    toggle_bot_premium: "针对机器人启用/禁用（会员）"
   member:
     state:
       "true": "🟢 作用于 %{element}"
@@ -99,48 +103,48 @@ settings:
   roles:
     name: "身分组"
     description: "为一个身分组启用/停用"
-    select: "选择一个身分组来编辑"
+    select: "选择一个身份组来编辑"
     content: "**为 %{element} 启用/停用 %{bot}**\n- %{state}\n- %{default_state}\n- %{rule}"
     state:
       "true": "🟢 为 %{element} 启用%{details}"
       "false": "🔴 为 %{element} 停用%{details}"
     button:
       rule:
-        "true": "至少一个身分组"
-        "false": "全部身分组"
+        "true": "至少一个身份组"
+        "false": "全部身份组"
         "premium": "更改匹配原则（会员）"
     rule:
-      "true": "使用「任何」的匹配原则（*至少需启用一个身分组*）"
-      "false": "使用「所有」的匹配原则（*需启用所有身分组*）"
+      "true": "使用“任何”的匹配原则（*至少需启用一个身份组*）"
+      "false": "使用“所有”的匹配原则（*需启用所有身份组*）"
   keywords:
-    name: "关键字"
-    description: "启用/停用特定的关键字"
-    empty: "没有设定关键字"
+    name: "关键词"
+    description: "启用/禁用特定的关键词"
+    empty: "没有设置关键词"
     state:
-      "true": "🟢 回应关键字 `%{element}`"
-      "false": "🔴 忽略关键字 `%{element}`"
+      "true": "🟢 响应关键词 `%{element}`"
+      "false": "🔴 忽略关键词 `%{element}`"
     content:
-      "true": "**只回应含有以下关键字的讯息：**\n%{keywords}"
-      "false": "**忽略含有以下关键字的讯息：**\n%{keywords}"
+      "true": "**只响应含有以下关键词的消息：**\n%{keywords}"
+      "false": "**忽略含有以下关键词的消息：**\n%{keywords}"
     button:
-      add: "新增关键字"
-      edit: "编辑关键字"
-      delete: "移除关键字"
-      premium: "新增关键字（会员 3 个关键字以上）"
-      max: "新增关键字（无法新增多于 25 个关键字）"
-      placeholder: "选择一个关键字来编辑"
+      add: "添加关键词"
+      edit: "编辑关键词"
+      delete: "删除关键词"
+      premium: "添加关键词（会员可添加超过 3 个关键词）"
+      max: "添加关键词（无法添加超过 25 个关键词）"
+      placeholder: "选择一个关键词来编辑"
       toggle_mode:
-        "true": "只回应关键字"
-        "false": "忽略关键字"
-        "premium": "忽略/回应关键字（会员）"
+        "true": "只响应关键词"
+        "false": "忽略关键词"
+        "premium": "忽略/响应关键词（会员）"
     modal:
-      title: "新增关键字"
+      title: "添加关键词"
       value:
-        label: "关键字"
-        placeholder: "输入欲新增的关键字（例：'mykeyword'）"
+        label: "关键词"
+        placeholder: "输入欲添加的关键词（例：'mykeyword'）"
       error:
-        exists: "这个关键字已经存在了"
-        length: "关键字必须小于 %{max} 个字元"
+        exists: "这个关键词已经存在了"
+        length: "关键词必须小于 %{max} 个字符"
   reply_method:
     name: "回复方式"
     description: "更改回复时的动作"
@@ -159,9 +163,16 @@ settings:
       state:
         "true": "🔕 讯息会透过 @silent 传送"
         "false": "🔔 讯息传送时会发送通知"
+    original_author_replica:
+      button:
+        "true": "以原作者副本身份发送"
+        "false": "以 %{bot} 身份发送"
+      state:
+        "true": "🪪 以原作者副本身份发送"
+        "false": "🤖 以 %{bot} 身份发送"
   webhooks:
     name: "Webhooks"
-    description: "为 Webhooks 启用/停用"
+    description: "为 Webhooks 启用/禁用"
     content: "**更改 Webhooks 的动作**\n%{state}"
     button:
       "true": "回复"
@@ -170,18 +181,18 @@ settings:
       "true": "🟢 回复 Webhooks"
       "false": "🔴 忽略 Webhooks"
   original_message:
-    name: "原始讯息"
-    description: "更改对原始讯息的动作"
-    content: "**更改要对原始讯息做什麽**\n%{state}%{perms}"
+    name: "原始消息"
+    description: "更改对原始消息的动作"
+    content: "**更改要对原始消息做什么**\n%{state}%{perms}"
     option:
       nothing:
-        label: "什麽都不做"
+        label: "什么都不做"
         emoji: "🚫"
       remove_embeds:
         label: "移除嵌入"
         emoji: "✂️"
       delete:
-        label: "完全删除讯息"
+        label: "完全删除消息"
         emoji: "🗑️"
   troubleshooting:
     name: "疑难排解"
@@ -191,20 +202,23 @@ settings:
       value: "%{latency} 毫秒"
     premium:
       name: "会员"
-      "true": "✨ 这个伺服器已启用会员功能！✨"
-      "false": "这个伺服器没有会员。"
+      "true": "✨ 这个服务器已启用会员功能！✨"
+      "false": "这个服务器没有会员。"
     permissions: "在 %{channel} 的权限"
     filters: "筛选器"
     websites: "网站"
     refresh: "重新整理"
-    custom_websites: "自订网站"
+    custom_websites: "自定义网站"
   websites:
     name: "网站"
-    description: "更改不同网站的设定"
+    description: "更改不同网站的设置"
     placeholder: "选择一个网站来编辑"
-    content: "**更改不同网站的设定**\n\n选择一个网站来编辑它的设定"
+    content: "**更改不同网站的设置**\n\n选择一个网站来编辑它的设置"
+    page_button: "显示 %{options_count} / %{total_options} 个网站（第 %{current_page}/%{total_pages} 页）"
   base_website:
-    description: "更改 %{name} 连结的设定"
+    description: "更改 %{name} 链接的设置"
+    content: "**启用/禁用 %{name} 链接修复并管理其选项**\n%{state}%{view}\n-# 致谢：%{credits}"
+    credits_separator: "、"
     view:
       normal:
         label: "一般显示"
@@ -220,7 +234,7 @@ settings:
         emoji: "📸"
     state:
       "true": "🟢 修復 %{name} 连结%{translation}"
-      "false": "🔴 不修復 %{name} 连结"
+      "false": "🔴 未修复 %{name} 链接"
     translation:
       "true": " 并翻译它们到 '%{lang}'"
       "false": " 但不翻译"
@@ -232,20 +246,21 @@ settings:
         "true": "翻译到 \"%{lang}\""
         "false": "停用翻译"
       translation_lang: "编辑翻译语言"
+  imageboards: "贴图版"
   lang_modal:
     title: "编辑翻译语言"
     label: "翻译语言"
     placeholder: "输入翻译的 2 字母 ISO 语言代码（例：'%{lang_iso}'）"
     error: "`%{invalid_lang}` 不是一个有效的语言。请输入一个有效的 2 字母 ISO 语言代码（例：`%{lang_iso}`）。[ISO 语言代码列表](<https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#Table>)"
   custom_websites:
-    name: "自订网站"
-    description: "新增或移除自订网站的修復"
-    content: "**新增或移除自订网站的修復**"
-    list: "\n\n已註册的网站：\n"
+    name: "自定义网站"
+    description: "添加或删除要修复的自定义网站"
+    content: "**添加或删除要修复的自定义网站**"
+    list: "\n\n已注册的网站：\n"
     website: "- %{name}: `%{domain}` → `%{fix_domain}`"
     selected_website: "- **%{name}: `%{domain}` → `%{fix_domain}`**"
     placeholder: "选择一个网站来编辑"
-    empty: "没有已註册的网站"
+    empty: "没有已注册的网站"
     button:
       add: "新增网站"
       edit: "编辑网站"
@@ -253,7 +268,7 @@ settings:
       premium: "新增网站（会员可多于 3 个网站）"
       max: "新增网站（无法新增多于 25 个网站）"
     modal:
-      title: "新增一个自订网站"
+      title: "添加自定义网站"
       name:
         label: "网站名称"
         placeholder: "输入网站的名称（例：\"我的网站\"）"
@@ -261,13 +276,13 @@ settings:
         label: "网站域名"
         placeholder: "输入网站的域名（例：\"mywebsite.com\"）"
       fix_domain:
-        label: "修復的网域"
-        placeholder: "输入修復的网域（例：\"fxmywebsite.com\"）"
+        label: "修复后域名"
+        placeholder: "输入修复后域名（例如：\"fxmywebsite.com\"）"
       error:
-        exists: "这个网站已经有存在的修復了"
-        length: "网站的网域和修復的网域不能为空（例：'mywebsite.com'）"
-        length_name: "网站名称的长度必须少于 %{max} 字元"
-        length_domain: "网站域名的长度必须少于 %{max} 字元"
+        exists: "这个网站已经有修复方式了"
+        length: "网站的域名和修复的域名不能为空（例：'mywebsite.com'）"
+        length_name: "网站名称的长度必须小于 %{max} 个字符"
+        length_domain: "网站域名的长度必须小于 %{max} 个字符"
 misc:
   discord_discovery_description: |
     FixTweetBot 是一个 Discord 机器人，它使用线上服务（例如 [FxTwitter](https://github.com/FixTweet/FxTwitter)）来修復社群媒体嵌入。

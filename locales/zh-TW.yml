@@ -53,6 +53,9 @@ settings:
     read_message_history:
       "true": "🟢 `讀取訊息歷史` 權限"
       "false": "🔴 缺少 `讀取訊息歷史` 權限"
+    manage_webhooks:
+      "true": "🟢 `管理 Webhook` 權限"
+      "false": "🔴 缺少 `管理 Webhook` 權限"
   filters:
     button:
       toggle:
@@ -160,6 +163,13 @@ settings:
       state:
         "true": "🔕 訊息會透過 @silent 傳送"
         "false": "🔔 訊息傳送時會發送通知"
+    original_author_replica:
+      button:
+        "true": "以原作者複本身分傳送"
+        "false": "以 %{bot} 身分傳送"
+      state:
+        "true": "🪪 以原作者複本身分傳送"
+        "false": "🤖 以 %{bot} 身分傳送"
   webhooks:
     name: "Webhooks"
     description: "為 Webhooks 啟用/停用"
@@ -204,6 +214,7 @@ settings:
     description: "更改不同網站的設定"
     placeholder: "選擇一個網站來編輯"
     content: "**更改不同網站的設定**\n\n選擇一個網站來編輯它的設定"
+    page_button: "顯示 %{options_count} / %{total_options} 個網站（第 %{current_page}/%{total_pages} 頁）"
   base_website:
     description: "更改 %{name} 連結的設定"
     content: "**啟用／停用 %{name} 的連結及管理選項**\n%{state}%{view}\n-# 鳴謝：%{credits}"
@@ -235,6 +246,7 @@ settings:
         "true": "翻譯到 \"%{lang}\""
         "false": "停用翻譯"
       translation_lang: "編輯翻譯語言"
+  imageboards: "圖版"
   lang_modal:
     title: "編輯翻譯語言"
     label: "翻譯語言"
@@ -242,8 +254,8 @@ settings:
     error: "`%{invalid_lang}` 不是一個有效的語言。請輸入一個有效的 2 字母 ISO 語言代碼（例：`%{lang_iso}`）。[ISO 語言代碼列表](<https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes#Table>)"
   custom_websites:
     name: "自訂網站"
-    description: "新增或移除自訂網站的修復"
-    content: "**新增或移除自訂網站的修復**"
+    description: "新增或移除要修復的自訂網站"
+    content: "**新增或移除要修復的自訂網站**"
     list: "\n\n已註冊的網站：\n"
     website: "- %{name}: `%{domain}` → `%{fix_domain}`"
     selected_website: "- **%{name}: `%{domain}` → `%{fix_domain}`**"
